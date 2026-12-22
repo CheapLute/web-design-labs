@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1b2531;
+    line-height: 1.5;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 32px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 17px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 32px;
+    background: #f3f5f7;
+    border-radius: 12px;
+}
+
+.text {
+    width: 240px;
+    flex-grow: 1;
+}
+
+.text p {
+    margin: 16px 0;
+    color: #525c67;
+}
+
+.pic {
+    width: 280px;
+    height: 300px;
+    flex-grow: 1;
+    background: white;
+}
+
+.btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: #234fd9;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    text-decoration: underline;
+}
+
+.light {
+    background: #f3f5f7;
+    color: #234fd9;
+    border: 1px solid #234fd9;
+}
+
+.dark {
+    background: #1b2531;
+}
+
+.price {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 24px;
+    border: 1px solid #e0e4e9;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.price li {
+    margin: 4px 0;
+}
+
+.skills {
+    padding: 24px 0;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 32px;
+}
+
+.card {
+    width: 300px;
+    padding: 24px;
+}
+
+.mid {
+    padding: 40px 24px;
+    border: 1px solid #e0e4e9;
+    border-radius: 12px;
+}
+
+.icon {
+    display: inline-block;
+    width: 40px;
+    line-height: 40px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    background: #edf2ff;
+    color: #234fd9;
+    font-weight: bold;
+}
+
+.card p, .topic p {
+    margin-top: 8px;
+    color: #525c67;
+    font-size: 14px;
+}
+
+.topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 570px;
+}
+
+.topic {
+    width: 182px;
+    padding: 14px;
+    border: 1px solid #dce1e7;
+    border-radius: 8px;
+}
+
+.active {
+    background: white;
+}
+
+.active h3 {
+    color: #9c4a26;
+}
